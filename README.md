@@ -18,5 +18,9 @@ This project processes over 500,000 rows of transactional data using a hybrid wo
 * **Seasonality Peak:** Monthly volume performance shows a clear upward trend towards the end of the year, peaking sharply in Q4 (November) due to seasonal shopping spikes.
 * **Actionable Advice:** Supply chain and inventory management should prioritize the Top 10 Products to avoid stockouts during peak Q4 periods.
 
-##  Dashboard Preview
-*(Insert your dashboard screenshot here)*
+<img width="1674" height="1378" alt="image" src="https://github.com/user-attachments/assets/9cc62a50-fa8c-434f-bf9b-8331fa5d114e" />
+
+
+
+
+
